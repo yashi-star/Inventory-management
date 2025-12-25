@@ -1,0 +1,7 @@
+com\inventory\exception\InvalidItemException.class
+com\inventory\model\ItemStatus.class
+com\inventory\exception\ItemNotFoundException.class
+com\inventory\manager\InventoryManager.class
+com\inventory\app\InventoryApp.class
+com\inventory\exception\InvalidInventoryOperationException.class
+com\inventory\model\Item.class

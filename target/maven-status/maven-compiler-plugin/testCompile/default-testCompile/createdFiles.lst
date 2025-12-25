@@ -1,0 +1,5 @@
+com\inventory\model\ItemStatusTest.class
+com\inventory\InventoryIntegrationTest.class
+com\inventory\exception\ExceptionTest.class
+com\inventory\manager\InventoryManagerTest.class
+com\inventory\model\ItemTest.class

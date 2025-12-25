@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.inventory.manager.InventoryManagerTest" time="0.343" tests="44" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\panty\OneDrive\Desktop\InterviewManagement\inventory-system\target\test-classes;C:\Users\panty\OneDrive\Desktop\InterviewManagement\inventory-system\target\classes;C:\Users\panty\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.9.2\junit-jupiter-api-5.9.2.jar;C:\Users\panty\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\panty\.m2\repository\org\junit\platform\junit-platform-commons\1.9.2\junit-platform-commons-1.9.2.jar;C:\Users\panty\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\panty\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.9.2\junit-jupiter-engine-5.9.2.jar;C:\Users\panty\.m2\repository\org\junit\platform\junit-platform-engine\1.9.2\junit-platform-engine-1.9.2.jar;C:\Users\panty\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.9.2\junit-jupiter-params-5.9.2.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
+    <property name="sun.java.command" value="C:\Users\panty\AppData\Local\Temp\surefire13219438820290466762\surefirebooter-20251222123338532_3.jar C:\Users\panty\AppData\Local\Temp\surefire13219438820290466762 2025-12-22T12-33-37_496-jvmRun1 surefire-20251222123338532_1tmp surefire_0-20251222123338532_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="com.inventory.manager.InventoryManagerTest"/>
+    <property name="surefire.test.class.path" value="C:\Users\panty\OneDrive\Desktop\InterviewManagement\inventory-system\target\test-classes;C:\Users\panty\OneDrive\Desktop\InterviewManagement\inventory-system\target\classes;C:\Users\panty\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.9.2\junit-jupiter-api-5.9.2.jar;C:\Users\panty\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\panty\.m2\repository\org\junit\platform\junit-platform-commons\1.9.2\junit-platform-commons-1.9.2.jar;C:\Users\panty\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\panty\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.9.2\junit-jupiter-engine-5.9.2.jar;C:\Users\panty\.m2\repository\org\junit\platform\junit-platform-engine\1.9.2\junit-platform-engine-1.9.2.jar;C:\Users\panty\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.9.2\junit-jupiter-params-5.9.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\panty"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\panty\OneDrive\Desktop\InterviewManagement\inventory-system"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\panty\AppData\Local\Temp\surefire13219438820290466762\surefirebooter-20251222123338532_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.9+7-LTS-338"/>
+    <property name="user.name" value="panty"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="maven.ext.class.path" value="C:\Users\panty\.vscode\extensions\oracle.oracle-java-25.0.0\nbcode\java\maven-nblib\netbeans-eventspy.jar"/>
+    <property name="localRepository" value="C:\Users\panty\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\panty\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.9"/>
+    <property name="user.dir" value="C:\Users\panty\OneDrive\Desktop\InterviewManagement\inventory-system"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Python312\Scripts\;C:\Python312\;C:\xampp\php;C:\MinGW\libexec\gcc\mingw32\9.2.0;C:\MinGW\bin;C:\Program Files\Microsoft VS Code;C:\oraclexe\app\oracle\product\11.2.0\server\bin;C:\Program Files\Microsoft VS Code\bin;C:\Users\panty\eclipse\java-2022-12\eclipse;C:\Users\panty\AppData\Local\Programs\Python\Python311;C:\Program Files\Python311\Scripts\;C:\Program Files\Python311\;C:\Program Files\Python311\python.exe;C:\Program Files\Python311\Scripts\pip.exe;C:\Users\panty\OneDrive\Desktop\PyCharm Community Edition 2023.1.3\bin;C:\Users\panty\PycharmProjects\pythonProject\venv\bin;C:\Users\panty\OneDrive\Desktop\get-pip.py;C:\Program Files\Git\cmd;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\HP\HP One Agent;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git LFS;C:\Program Files\CMake\bin;c:\Users\panty\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Apache\maven\bin;C:\Users\panty\.console-ninja\.bin;C:\Users\panty\AppData\Local\Microsoft\WindowsApps;C:\Users\panty\OneDrive\Desktop\PyCharm Community Edition 2023.1.3\bin;C:\Users\panty\OneDrive\Desktop\PyCharm 2023.1.3\bin;C:\Users\panty\OneDrive\Desktop\get-pip.py;C:\Users\panty\AppData\Roaming\Python\Python311\Scripts;C:\Users\panty\Downloads\mongosh-2.2.10-win32-x64\mongosh-2.2.10-win32-x64;C:\Users\panty\AppData\Roaming\npm;C:\Users\panty\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Java\jdk-19;C:\Program Files\Java\jdk-19\bin;C:\Users\panty\AppData\Local\Programs\IntelliJ IDEA 2025.2.4\bin;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.9+7-LTS-338"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testSearchResultsDefensiveCopies" classname="com.inventory.manager.InventoryManagerTest" time="0.073"/>
+  <testcase name="testAddDuplicateItemId" classname="com.inventory.manager.InventoryManagerTest" time="0.014"/>
+  <testcase name="testUpdateItemSkipNameWithNull" classname="com.inventory.manager.InventoryManagerTest" time="0.002"/>
+  <testcase name="testAddMultipleItems" classname="com.inventory.manager.InventoryManagerTest" time="0.002"/>
+  <testcase name="testSearchByNameNotFound" classname="com.inventory.manager.InventoryManagerTest" time="0.002"/>
+  <testcase name="testUpdateItemNegativeQuantity" classname="com.inventory.manager.InventoryManagerTest" time="0.002"/>
+  <testcase name="testUpdateItemSuccess" classname="com.inventory.manager.InventoryManagerTest" time="0.004"/>
+  <testcase name="testUpdateNonExistentItem" classname="com.inventory.manager.InventoryManagerTest" time="0.003"/>
+  <testcase name="testDisplayByStatusLowStock" classname="com.inventory.manager.InventoryManagerTest" time="0.026">
+    <system-out><![CDATA[
+==========================================================================================
+ITEMS WITH STATUS: Low Stock ⚠
+==========================================================================================
+ID   | Name                 |   Quantity |      Price |          Status
+------------------------------------------------------------------------------------------
+2    | Item2                |          3 |     100.00 | ⚠
+==========================================================================================
+Total Items with Low Stock status: 1
+==========================================================================================
+
+]]></system-out>
+  </testcase>
+  <testcase name="testAddItemWithNullName" classname="com.inventory.manager.InventoryManagerTest" time="0.003"/>
+  <testcase name="testAddItemWithZeroPrice" classname="com.inventory.manager.InventoryManagerTest" time="0.003"/>
+  <testcase name="testQuantityOne" classname="com.inventory.manager.InventoryManagerTest" time="0.002"/>
+  <testcase name="testLargeQuantity" classname="com.inventory.manager.InventoryManagerTest" time="0.003"/>
+  <testcase name="testSmallDecimalPrice" classname="com.inventory.manager.InventoryManagerTest" time="0.003"/>
+  <testcase name="testUpdateItemEmptyName" classname="com.inventory.manager.InventoryManagerTest" time="0.002"/>
+  <testcase name="testDisplayAllItemsEmpty" classname="com.inventory.manager.InventoryManagerTest" time="0.002"/>
+  <testcase name="testAddItemWithNegativePrice" classname="com.inventory.manager.InventoryManagerTest" time="0.002"/>
+  <testcase name="testDeleteItemSuccess" classname="com.inventory.manager.InventoryManagerTest" time="0.003"/>
+  <testcase name="testAddItemWithNegativeQuantity" classname="com.inventory.manager.InventoryManagerTest" time="0.003"/>
+  <testcase name="testDisplayByStatusInStock" classname="com.inventory.manager.InventoryManagerTest" time="0.009">
+    <system-out><![CDATA[
+==========================================================================================
+ITEMS WITH STATUS: In Stock ✓
+==========================================================================================
+ID   | Name                 |   Quantity |      Price |          Status
+------------------------------------------------------------------------------------------
+1    | Item1                |         10 |     100.00 | ✓
+==========================================================================================
+Total Items with In Stock status: 1
+==========================================================================================
+
+]]></system-out>
+  </testcase>
+  <testcase name="testDisplayStatisticsSuccess" classname="com.inventory.manager.InventoryManagerTest" time="0.008">
+    <system-out><![CDATA[
+================================================================================
+INVENTORY STATISTICS & ANALYTICS
+================================================================================
+Total Unique Items:          2
+Total Quantity in Stock:     60 units
+Total Inventory Value:       $10499.40
+Average Price per Unit:      $174.99
+Highest Priced Item:         $899.99
+Lowest Priced Item:          $29.99
+--------------------------------------------------------------------------------
+Items In Stock:              2
+Items Low Stock:             0
+Items Out of Stock:          0
+================================================================================
+
+]]></system-out>
+  </testcase>
+  <testcase name="testSearchByNameMultipleMatches" classname="com.inventory.manager.InventoryManagerTest" time="0.002"/>
+  <testcase name="testDisplayStatisticsEmpty" classname="com.inventory.manager.InventoryManagerTest" time="0.002"/>
+  <testcase name="testUpdateItemInvalidPrice" classname="com.inventory.manager.InventoryManagerTest" time="0.002"/>
+  <testcase name="testAddNullItem" classname="com.inventory.manager.InventoryManagerTest" time="0.002"/>
+  <testcase name="testItemNameWithSpaces" classname="com.inventory.manager.InventoryManagerTest" time="0.001"/>
+  <testcase name="testDisplayByStatusOutOfStock" classname="com.inventory.manager.InventoryManagerTest" time="0.006">
+    <system-out><![CDATA[
+==========================================================================================
+ITEMS WITH STATUS: Out of Stock ✗
+==========================================================================================
+ID   | Name                 |   Quantity |      Price |          Status
+------------------------------------------------------------------------------------------
+3    | Item3                |          0 |     100.00 | ✗
+==========================================================================================
+Total Items with Out of Stock status: 1
+==========================================================================================
+
+]]></system-out>
+  </testcase>
+  <testcase name="testUpdateItemSkipQuantityWithNegative" classname="com.inventory.manager.InventoryManagerTest" time="0.001"/>
+  <testcase name="testStateConsistency" classname="com.inventory.manager.InventoryManagerTest" time="0.001"/>
+  <testcase name="testDeleteSpecificItemMultiple" classname="com.inventory.manager.InventoryManagerTest" time="0.003"/>
+  <testcase name="testSearchByNameEmpty" classname="com.inventory.manager.InventoryManagerTest" time="0.002"/>
+  <testcase name="testSearchByNameExact" classname="com.inventory.manager.InventoryManagerTest" time="0.001"/>
+  <testcase name="testAddItemSuccess" classname="com.inventory.manager.InventoryManagerTest" time="0.003"/>
+  <testcase name="testSearchByNameNull" classname="com.inventory.manager.InventoryManagerTest" time="0.002"/>
+  <testcase name="testLargePrice" classname="com.inventory.manager.InventoryManagerTest" time="0.001"/>
+  <testcase name="testAddItemDefensiveCopy" classname="com.inventory.manager.InventoryManagerTest" time="0.001"/>
+  <testcase name="testDisplayAllItemsSuccess" classname="com.inventory.manager.InventoryManagerTest" time="0.004">
+    <system-out><![CDATA[
+================================================================================
+INVENTORY ITEMS
+================================================================================
+ID   | Name                 |   Quantity |      Price
+--------------------------------------------------------------------------------
+ID: 1 | Name: Laptop               | Quantity:    10 | Price: $899.99 | Status: In Stock
+ID: 2 | Name: Mouse                | Quantity:    50 | Price: $29.99 | Status: In Stock
+================================================================================
+Total Items in Inventory: 2
+================================================================================
+
+]]></system-out>
+  </testcase>
+  <testcase name="testDeleteNonExistentItem" classname="com.inventory.manager.InventoryManagerTest" time="0.003"/>
+  <testcase name="testSearchByNameCaseInsensitive" classname="com.inventory.manager.InventoryManagerTest" time="0.001"/>
+  <testcase name="testItemNameSpecialCharacters" classname="com.inventory.manager.InventoryManagerTest" time="0.001"/>
+  <testcase name="testAddItemWithEmptyName" classname="com.inventory.manager.InventoryManagerTest" time="0.003"/>
+  <testcase name="testSearchByNamePartial" classname="com.inventory.manager.InventoryManagerTest" time="0.001"/>
+  <testcase name="testZeroQuantity" classname="com.inventory.manager.InventoryManagerTest" time="0.001"/>
+  <testcase name="testMultipleOperations" classname="com.inventory.manager.InventoryManagerTest" time="0.001"/>
+</testsuite>
